@@ -1,5 +1,11 @@
 # Danmaker Hyperchain 
 
-This is a framework for creating bullet games using a visual scripting system. 
+This is a package for creating bullet games using a combination of a visual scripting system and specialized underlying framework. 
 
-For an explanation of how the system works, visit 
+For further details on the rationale and the underlying structure of the framework, visit [The Framework](https://github.com/max-awesome-2/Gelinas-Max_AdvTop26/wiki/The-Framework).
+
+## What problem does Danmaker Hyperchain solve?
+This package is essentially a visual scripting environment tailored specifically for bullet pattern design.
+
+## What sets it apart from alternatives?
+As far as I have found, there are no free alternatives that address the problems of action sequencing in quite the same way.
