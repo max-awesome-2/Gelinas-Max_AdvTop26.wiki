@@ -1,0 +1,1 @@
+Custom nodes are simple to script in.
