@@ -4,18 +4,25 @@ This page contains some short embedded tutorial videos for using Danmaker Hyperc
 ## Getting Started
 To get started, you need to spawn a bullet! (and create a graph).
 
-[create graph -> spawn one node]
+[create graph -> spawn one node, test with preview window]
 
 ## Basic Bullet Behaviour
-
+These tutorials will teach you how to get your bullets moving.
 
 ### Setting Entity Attributes
+Setting speed, size etc.
 
-### Loops
+[start from empty graph, spawn one, set speed, set size, set color]
 
-### Branches
+### Loop & Wait
+[start from empty graph, create a loop and spawn three]
 
-### Destructible Enemies
+### Shooting at the Player
+[create shot, point at player node]
+
+### Nested Shots
+
+### Branch
 
 ## Advanced Bullet Behaviour
 
@@ -24,6 +31,8 @@ To get started, you need to spawn a bullet! (and create a graph).
 ### Function Bindings
 
 ### Storing & Accessing Variables
+
+### Branches
 
 ## Advanced Spawning
 
