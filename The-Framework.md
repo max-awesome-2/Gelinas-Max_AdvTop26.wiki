@@ -1,19 +1,36 @@
-## The Problem With Traditional Action Sequencing
-Bullet behaviour scripting involves a lot of sequenced events. When you imagine a bullet pattern in your head, you imagine actions occurring in a chronological sequence: e.g. 'this enemy spawns three bullets in a cone, which slow down over one second, then each explode into a circle of 10 bullets'. Writing this out in steps...
+## The Problem With Bullet Pattern Design in Unity
+Bullet pattern scripting involves a lot of sequenced events. When you imagine a bullet pattern in your head, you imagine actions occurring in a chronological sequence: e.g. 'this enemy spawns three bullets in a cone, which slow down over one second, then each explode into a circle of 10 bullets'. Writing this out in steps...
 1. Spawn three bullets in a cone.
 For each of those three bullets:
-1. Slow down over one second.
-2. Spawn 10 bullets in a radial pattern.
-For each of those ten new bullets:
-1. Shoot outwards.
+    1. Slow down over one second.
+    2. Spawn 10 bullets in a radial pattern.
+    For each of those ten new bullets:
+        1. Shoot outwards.
 
-It's so simple to write down, but how do we code this? Approaching this from a standard Unity perspective: naturally, you would start with a bullet base class with methods like 'spawn bullets' and 'set speed'. Then, to write the behaviour for the enemy, you might give them a subclass of that script, and write all the above listed steps in one coroutine. But then, how do you make each of the new bullets slow down over one second? Now it's starting to seem like a good idea to split each of the bullets involved into their own behaviour subclasses. But now, for just one enemy, you have three new subclasses, and every change you make, you have to wait 15 seconds for your code to recompile before you can test your changes - and by the way, what are you going to name those new subclasses? And what happens a week from now when you have 50 bullet behaviour subclasses, and you want to make a change to a particular one, but you can't quite remember which script it's under?
+It's simple enough to write down, but how do we code this? The naïve approach would involve creating a new script for each of these bullet archetypes, and hard-coding their behaviour in coroutines. But now you have _three_ new scripts for this one simple pattern, and you have to jump around between them to script the behaviour.
 
-The problem with this approach, which I have tried to illustrate above, is that it creates friction. I've found that friction is the number one enemy of fluid action sequencing, especially in a bullet hell game where you're going to be repeating the process hundreds or thousands of times - each small piece of friction we remove has its benefits multiplied a thousandfold. So, Danmaker Hyperchain is a system designed to **eliminate as much friction as possible from the action sequencing process.**
+[PUT A VISUAL HERE]
+
+This approach creates a lot of complexity, which creates friction for you, as the designer. I've found that friction is the number one enemy of fluid bullet pattern design, especially in a bullet hell game where you're going to be repeating the process hundreds or thousands of times - each small piece of friction we remove has its benefits multiplied a thousandfold. 
+
+So, an alternative approach might be to create your own system using ScriptableObjects. This way, you don't need to worry about making a bunch of extra scripts - you pre-program pattern 'archetypes' (arc, circle, etc.), and then you can add and nest them in a list view to represent chronological steps. [PUT A VISUAL HERE]
+But now the complexity of your patterns are bound only to the archetypes that you've coded. Not to mention, the more complex you make the pattern, the harder it gets to read it...
+
+So, Danmaker Hyperchain was designed with three goals in mind:
+1. **Eliminate as much friction as possible from the bullet pattern design process.**
+2. **Maintain freedom for the user to design arbitrarily complex bullet patterns.**
+3. **Pattern designs should be readable no matter how complex they get.**
+
+This is how easy it is to script the above behaviour in Danmaker Hyperchain:
+
 
 ## How does Danmaker Hyperchain eliminate friction?
+### 1. Visual Scripting
 This package uses a visual scripting environment to script bullet patterns. This reduces time spent switching between scripts, searching through scripts, recompiling, etc. and increases readability.
-There are a library of pre-coded nodes that cover much of the functionality you might need for scripting bullet patterns.
+### 2. Premade Nodes
+There are a library of premade nodes that cover much of the functionality you might need for scripting bullet patterns.
+### 3. System Structure
+The branching structure of the system is suited to effortlessly fit the needs of bullet pattern scripting. Spawning new bullets and applying the same behaviour to them no longer
 
 ## What are HCEntities?
 
