@@ -40,13 +40,21 @@ Setting speed, size etc.
 
 ### The 'DefineNewSpawn' Node
 
-### Spawn Modifiers
-
-### Saving & Loading Spawn Patterns
-
 ### Spawn Index
 
+[spawn index + arc math to do arc spawn]
+
+### Spawn Modifiers
+
+[
+
+### Saving & Loading Spawn Patterns
+[define two patterns, save and load them] 
+
+
 ### Mirror Symmetry
+
+[mirror pingpong stagger circle
 
 ### Radial & Arc Symmetry
 
