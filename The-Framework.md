@@ -33,7 +33,9 @@ This package uses a visual scripting environment to script bullet patterns. This
 ### 2. Premade Nodes
 There are a library of premade nodes that cover much of the functionality you might need for scripting bullet patterns.
 ### 3. System Structure
-The branching structure of the system is suited to effortlessly fit the needs of bullet pattern scripting. Spawning new bullets and applying the same behaviour to them no longer
+The branching structure of the system is suited to effortlessly fit the needs of bullet pattern scripting. 
+
+## The Instruction System
 
 ## What are HCEntities?
 
