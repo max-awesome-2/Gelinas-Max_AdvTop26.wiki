@@ -18,11 +18,13 @@ Setting speed, size etc.
 [start from empty graph, create a loop and spawn three]
 
 ### Shooting at the Player
-[create shot, point at player node]
+[work from above, create shot, point at player node]
 
 ### Nested Shots
+[spawnone -> point at player -> loop -> spawn shot -> point at player]
 
 ### Branch
+[await condition]
 
 ## Advanced Bullet Behaviour
 
