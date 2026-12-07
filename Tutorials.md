@@ -19,7 +19,7 @@ To get started, you need to spawn a bullet!
 ### Storing & Accessing Variables
 
 ## Advanced Spawning
-This section covers functionality re
+
 ### The 'DefineNewSpawn' Node
 
 ### Spawn Modifiers
@@ -27,6 +27,10 @@ This section covers functionality re
 ### Saving & Loading Spawn Patterns
 
 ### Spawn Index
+
+### Mirror Symmetry
+
+### Radial & Arc Symmetry
 
 ## Organizational Features
 
