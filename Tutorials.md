@@ -1,8 +1,8 @@
 # Tutorials
 This page contains some short embedded tutorial videos for using Danmaker Hyperchain.
 
-## Basic Spawning
-To get started, you need to spawn a bullet!
+## Spawning a Bullet 
+To get started, you need to spawn a bullet! (and create a graph).
 
 ## Basic Bullet Behaviour
 
@@ -15,6 +15,8 @@ To get started, you need to spawn a bullet!
 ### Destructible Enemies
 
 ## Advanced Bullet Behaviour
+
+### Parallels
 
 ### Function Bindings
 
