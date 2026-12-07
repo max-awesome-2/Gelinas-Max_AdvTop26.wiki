@@ -3,11 +3,16 @@ See the sample scene for a demonstration of all the elements necessary to use Hy
 
 ## The Player Object
 
-Your player object needs to inherit HCPlayer and have a 2D collider and Rigidbody2D (ideally kinematic). This is all.
+Making a custom player object is fairly simple. All it needs is:
+* A script on it inheriting **HCPlayer**
+* A 2D collider
+* A kinematic Rigidbody2D
 
 ## Custom Sprites
+Custom sprites can be added into the folder Resources / Sprites. You can set the sprite of an entity with the SetSprite node.
 
 ## Animations
+
 
 ## Adding New Entity Types
 
