@@ -36,7 +36,10 @@ There are a library of premade nodes that cover much of the functionality you mi
 The branching structure of the system is suited to effortlessly fit the needs of bullet pattern scripting. 
 
 ## The Instruction System
+The bullet behaviour system is based around a model not unlike machine code. When a Hyperchain graph is parsed, each node is converted to an instruction which is placed into a list. 
 
-## What are HCEntities?
+### What are HCEntities?
+An HCEntity represents any kind of behaviour agent that will need to read and execute instructions - mainly enemies and bullets. Each HCEntity has a pointer to a spot in the instruction list that tells it which instruction to process next.
 
-## What is an HCCommand?
+### What is an HCCommand?
+An HCCommand is an object representing one behaviour instruction. It holds a specific command a list of arguments. For example, 'SetSpeed' is an instruction that tells an entity to set its speed value to a given number.
