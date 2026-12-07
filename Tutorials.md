@@ -1,4 +1,3 @@
-# Tutorials
 This page contains some short embedded tutorial videos for using Danmaker Hyperchain.
 
 ## Getting Started
