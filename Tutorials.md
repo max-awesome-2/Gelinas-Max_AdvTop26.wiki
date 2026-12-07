@@ -12,6 +12,8 @@ To get started, you need to spawn a bullet!
 
 ### Branches
 
+### Destructible Enemies
+
 ## Advanced Bullet Behaviour
 
 ### Function Bindings
