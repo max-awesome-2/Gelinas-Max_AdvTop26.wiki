@@ -46,7 +46,7 @@ Setting speed, size etc.
 
 ### Spawn Modifiers
 
-[
+[stagger, then loopmode - add pingpong to prior one]
 
 ### Saving & Loading Spawn Patterns
 [define two patterns, save and load them] 
@@ -54,7 +54,7 @@ Setting speed, size etc.
 
 ### Mirror Symmetry
 
-[mirror pingpong stagger circle
+[mirror pingpong stagger circle]
 
 ### Radial & Arc Symmetry
 
