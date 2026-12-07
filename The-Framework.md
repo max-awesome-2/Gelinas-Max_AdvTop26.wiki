@@ -13,7 +13,10 @@ It's simple enough to write down, but how do we code this? The naïve approach w
 
 This approach creates a lot of complexity, which creates friction for you, as the designer. I've found that friction is the number one enemy of fluid bullet pattern design, especially in a bullet hell game where you're going to be repeating the process hundreds or thousands of times - each small piece of friction we remove has its benefits multiplied a thousandfold. 
 
-So, an alternative approach might be to create your own system using ScriptableObjects. This way, you don't need to worry about making a bunch of extra scripts - you pre-program pattern 'archetypes' (arc, circle, etc.), and then you can add and nest them in a list view to represent chronological steps. [PUT A VISUAL HERE]
+So, an alternative approach might be to create your own system using ScriptableObjects. This way, you don't need to worry about making a bunch of extra scripts - you pre-program pattern 'archetypes' (arc, circle, etc.), and then you can add and nest them in a list view to represent chronological steps.
+
+[PUT A VISUAL HERE]
+
 But now the complexity of your patterns are bound only to the archetypes that you've coded. Not to mention, the more complex you make the pattern, the harder it gets to read it...
 
 So, Danmaker Hyperchain was designed with three goals in mind:
