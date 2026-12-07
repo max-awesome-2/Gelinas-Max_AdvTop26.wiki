@@ -25,7 +25,7 @@ So, Danmaker Hyperchain was designed with three goals in mind:
 3. **Pattern designs should be readable no matter how complex they get.**
 
 This is how easy it is to script the above behaviour in Danmaker Hyperchain:
-
+[put a video here]
 
 ## How does Danmaker Hyperchain eliminate friction?
 ### 1. Visual Scripting
