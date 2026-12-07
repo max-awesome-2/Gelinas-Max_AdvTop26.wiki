@@ -23,6 +23,9 @@ Setting speed, size etc.
 ### Nested Shots
 [spawnone -> point at player -> loop -> spawn shot -> point at player]
 
+### Enemies
+[makekillable, show how to play a graph in sample scene]
+
 ### Branch
 [await condition]
 
@@ -51,18 +54,22 @@ Setting speed, size etc.
 ### Saving & Loading Spawn Patterns
 [define two patterns, save and load them] 
 
-
 ### Mirror Symmetry
 
 [mirror pingpong stagger circle]
 
 ### Radial & Arc Symmetry
+[use pingpong arc from earlier, add radial symmetry]
 
 ## Organizational Features
 
-### Subgraphs
-
 ### Flow Functions
+[create flow function to define enemy type - skull that goes down left / right and changes sprite based on movement direction]
 
+### Include Graph as Dependency 
+[use the above function in another graph]
+
+### Subgraphs
+Subgraphs are a bit of a pain in the butt to use.
 
 
