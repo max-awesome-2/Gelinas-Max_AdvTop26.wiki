@@ -12,6 +12,8 @@ It's so simple to write down, but how do we code this? Approaching this from a s
 The problem with this approach, which I have tried to illustrate above, is that it creates friction. I've found that friction is the number one enemy of fluid action sequencing, especially in a bullet hell game where you're going to be repeating the process hundreds or thousands of times - each small piece of friction we remove has its benefits multiplied a thousandfold. So, Danmaker Hyperchain is a system designed to **eliminate as much friction as possible from the action sequencing process.**
 
 ## How does Danmaker Hyperchain eliminate friction?
+This package uses a visual scripting environment to script bullet patterns. This reduces time spent switching between scripts, searching through scripts, recompiling, etc. and increases readability.
+There are a library of pre-coded nodes that cover much of the functionality you might need for scripting bullet patterns.
 
 ## What are HCEntities?
 
