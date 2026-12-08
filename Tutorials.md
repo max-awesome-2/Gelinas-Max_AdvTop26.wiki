@@ -25,7 +25,7 @@ Setting speed, size etc.
 ### Enemies
 [makekillable, show how to play a graph in sample scene]
 
-### Branch
+### Branch & AwaitCondition
 [await condition]
 
 ## Advanced Bullet Behaviour
