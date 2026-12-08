@@ -3,7 +3,8 @@ This page contains some short embedded tutorial videos for using Danmaker Hyperc
 ## Getting Started
 To get started, you need to spawn a bullet! (and create a graph).
 
-[create graph -> spawn one node, test with preview window]
+https://github.com/user-attachments/assets/ce97fa55-b79d-4002-af89-54bf44e7b98d
+
 
 ## Basic Bullet Behaviour
 These tutorials will teach you how to get your bullets moving.
