@@ -38,6 +38,8 @@ The branching structure of the system is suited to effortlessly fit the needs of
 ## The Instruction System
 The bullet behaviour system is based around a model not unlike machine code. When a Hyperchain graph is parsed, each node is converted to an instruction which is placed into a list. 
 
+<img width="595" height="822" alt="image" src="https://github.com/user-attachments/assets/23a98cd5-2483-4a7f-8b6e-746c64d7acde" />
+
 ### What are HCEntities?
 An HCEntity represents any kind of behaviour agent that will need to read and execute instructions - mainly enemies and bullets. Each HCEntity has a pointer to a spot in the instruction list that tells it which instruction to process next.
 
