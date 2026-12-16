@@ -13,17 +13,17 @@ This package is essentially a visual scripting environment tailored specifically
 As far as I have found, there are no free alternatives that address the problems of action sequencing in quite the same way.
 
 ## Features
-# Support for Custom Nodes
+### Support for Custom Nodes
 
-# Node Descriptions & Port Tooltips
+### Node Descriptions & Port Tooltips
 
-# Variables
+### Variables
 Entities can define int, float, bool or string variables. These variables can also be accessed by child entities.
 
-# Flow Functions
+### Flow Functions
 Using the Define Flow Function and Execute Flow Function nodes, you can reuse node chains.
 
-# Loops & Branching
+### Loops & Branching
 Loop, Break, Continue, Branch, AwaitCondition nodes.
 
-# Attribute Bindings
+### Attribute Bindings
