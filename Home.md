@@ -14,16 +14,21 @@ As far as I have found, there are no free alternatives that address the problems
 
 ## Features
 ### Support for Custom Nodes
+See [The Framework](https://github.com/max-awesome-2/Gelinas-Max_AdvTop26/wiki/The-Framework).
 
 ### Node Descriptions & Port Tooltips
 
 ### Variables
-Entities can define int, float, bool or string variables. These variables can also be accessed by child entities.
+Entities can define int, float, bool or string variables. These variables can also be accessed by other entities within 'scope' (i.e. child entities, children of child entities, etc.).
+[Add diagram & graph visuals]
+
 
 ### Flow Functions
 Using the Define Flow Function and Execute Flow Function nodes, you can reuse node chains.
+[Add visuals]
 
 ### Loops & Branching
 Loop, Break, Continue, Branch, AwaitCondition nodes.
+[Add visuals]
 
 ### Attribute Bindings
