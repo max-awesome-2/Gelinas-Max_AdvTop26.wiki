@@ -76,6 +76,6 @@ https://github.com/user-attachments/assets/e8c92eb3-12d8-4f42-8375-5a030393d92e
 [use the above function in another graph]
 
 ### Subgraphs
-Subgraphs are a bit of a pain in the butt to use.
+[TODO: revisit this after making sure subgraphs actually work in the project]
 
 
